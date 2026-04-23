@@ -1,0 +1,11 @@
+SpeechRecognition
+vosk
+pyttsx3
+pydub
+librosa
+numpy
+scipy
+nltk
+vaderSentiment
+pyautogui
+pytest
