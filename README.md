@@ -161,6 +161,6 @@ This repository is accompanied by a detailed PDF report describing the architect
 ## 🙋‍♂️ Author
 
 **Sachin Tiwari**  
-FY B.Tech Computer Science Engineering  
+SY B.Tech CSE-AIML  
 
 Feel free to open issues or submit pull requests if you want to extend or improve EDIVA.
